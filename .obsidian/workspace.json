@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02 Projetos/Backlog de Projetos.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Backlog de Projetos"
+              "title": "README"
             }
           }
         ]
@@ -187,6 +187,13 @@
   },
   "active": "17c30e8fefb492ef",
   "lastOpenFiles": [
+    "02 Projetos/estudo-concursos/Decisions/ADR-006-ia-opcional-via-agente-mcp.md",
+    "02 Projetos/estudo-concursos/Decisions/ADR-005-conteudo-de-questoes-sem-scraping.md",
+    "02 Projetos/estudo-concursos/Decisions/ADR-004-modelo-de-dados-centrado-no-edital.md",
+    "02 Projetos/estudo-concursos/Decisions/ADR-003-revisao-espacada-com-fsrs.md",
+    "02 Projetos/estudo-concursos/Decisions/ADR-002-mcp-e-integracao-com-o-vault.md",
+    "02 Projetos/estudo-concursos/Decisions/ADR-001-app-local-com-sqlite.md",
+    "02 Projetos/Backlog de Projetos.md",
     "05 Fontes e Recursos/Redes Sociais/Linkedin.md",
     "03 Areas/Carreira/Carreira em Engenharia de Software.md",
     "03 Areas/Carreira/Carreira.md",
@@ -206,13 +213,6 @@
     "04 Knowledge/Autosave confiável em editores de entidades.md",
     "04 Knowledge/Autenticação local - Alinhamento entre origem e URL base.md",
     "04 Knowledge/Arquitetura Serverless Orientada a Eventos com Custo Zero.md",
-    "03 Areas/Carreira/PDI/Trilhas/T5 Cloud, Infra e Segurança.md",
-    "03 Areas/Carreira/PDI/Trilhas/T4 IA Aplicada ao Dia a Dia.md",
-    "03 Areas/Carreira/PDI/Trilhas/T3 Produto e Geração de Valor.md",
-    "03 Areas/Carreira/PDI/Trilhas/T2 Comunicação e Influência.md",
-    "03 Areas/Carreira/PDI/Trilhas/T1 System Design e Arquitetura.md",
-    "03 Areas/Carreira/PDI/Ciclos/2026.2.md",
-    "03 Areas/Carreira/PDI/Ciclos/2026.1.md",
     "05 Fontes e Recursos/Redes Sociais",
     "02 Projetos/meu-pdi/Sessions",
     "03 Areas/Carreira/PDI/Trilhas",
