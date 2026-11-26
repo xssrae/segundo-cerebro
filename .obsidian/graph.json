@@ -1,0 +1,58 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": true,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "docker",
+      "color": {
+        "a": 1,
+        "rgb": 12572669
+      }
+    },
+    {
+      "query": "rayo-cozy-space",
+      "color": {
+        "a": 1,
+        "rgb": 12686977
+      }
+    },
+    {
+      "query": "noctus",
+      "color": {
+        "a": 1,
+        "rgb": 13100427
+      }
+    },
+    {
+      "query": "raeccoon-dev",
+      "color": {
+        "a": 1,
+        "rgb": 14333166
+      }
+    },
+    {
+      "query": "rayo",
+      "color": {
+        "a": 1,
+        "rgb": 16050872
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": -0.1,
+  "nodeSizeMultiplier": 1.64889442541264,
+  "lineSizeMultiplier": 1.67331049517284,
+  "collapse-forces": true,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
+  "linkStrength": 1,
+  "linkDistance": 250,
+  "scale": 0.5087618855792594,
+  "close": true
+}

@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "meu-pdi": {
+      "command": "node",
+      "args": [
+        "--import",
+        "file:///C:/Projetos/meu-pdi/node_modules/tsx/dist/loader.mjs",
+        "C:/Projetos/meu-pdi/src/server/mcp-stdio.ts"
+      ]
+    },
+    "linkedin": {
+      "command": "uvx",
+      "args": ["mcp-server-linkedin"],
+      "env": { "UV_HTTP_TIMEOUT": "300" }
+    }
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "main": {
+    "id": "469515b04913da5d",
+    "type": "split",
+    "children": [
+      {
+        "id": "a32bdfcfadbf290f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "17c30e8fefb492ef",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02 Projetos/Backlog de Projetos.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Backlog de Projetos"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "e110f547ef40567d",
+    "type": "split",
+    "children": [
+      {
+        "id": "61859cd2fa3ee95a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4599820679dea105",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de arquivos"
+            }
+          },
+          {
+            "id": "f737c5cd95b3242a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:raeccoon-dev",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Procurar"
+            }
+          },
+          {
+            "id": "686469edbe31d153",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "7c7f9a52d370ab37",
+    "type": "split",
+    "children": [
+      {
+        "id": "5801dac19e8a12d7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "49de79fc18ea68fa",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Links inversos"
+            }
+          },
+          {
+            "id": "90206b4574c64e1b",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Links de saída"
+            }
+          },
+          {
+            "id": "46ddb8dd8dba4aa5",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "a84446c79a25511f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas as propriedades"
+            }
+          },
+          {
+            "id": "1ec3d0dca8c17986",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Sumário"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir a troca rápida": false,
+      "graph:Abrir visualização em gráfico": false,
+      "canvas:Criar novo canvas": false,
+      "daily-notes:Abrir a nota de hoje": false,
+      "templates:Inserir modelo": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Criar nova base": false
+    }
+  },
+  "active": "17c30e8fefb492ef",
+  "lastOpenFiles": [
+    "05 Fontes e Recursos/Redes Sociais/Linkedin.md",
+    "03 Areas/Carreira/Carreira em Engenharia de Software.md",
+    "03 Areas/Carreira/Carreira.md",
+    "01 Daily/2026-10-08.md",
+    "04 Knowledge/Vite - Variáveis VITE são públicas no navegador.md",
+    "02 Projetos/raeccoon-dev/raeccoon-dev.md",
+    "02 Projetos/raeccoon-dev/Architecture.md",
+    "04 Knowledge/SPA com BrowserRouter em hospedagem estática.md",
+    "04 Knowledge/Retomada das melhorias de experiência.md",
+    "04 Knowledge/Plano de Implementação - Capas de Posts e Filtro Busca por Tags no Blog.md",
+    "04 Knowledge/Plan - Feature - AWS Free Tier.md",
+    "04 Knowledge/Plan - Feature - AWS.md",
+    "04 Knowledge/Kafka - Confirmar offset após efeito persistente.md",
+    "04 Knowledge/Documentação das Alterações — Sistema de Blog & Markdown.md",
+    "04 Knowledge/Dev Skill Manager Application.md",
+    "04 Knowledge/Blog com Markdown MDX — Implementando leitura de arquivos reais com Antigravity.md",
+    "04 Knowledge/Autosave confiável em editores de entidades.md",
+    "04 Knowledge/Autenticação local - Alinhamento entre origem e URL base.md",
+    "04 Knowledge/Arquitetura Serverless Orientada a Eventos com Custo Zero.md",
+    "03 Areas/Carreira/PDI/Trilhas/T5 Cloud, Infra e Segurança.md",
+    "03 Areas/Carreira/PDI/Trilhas/T4 IA Aplicada ao Dia a Dia.md",
+    "03 Areas/Carreira/PDI/Trilhas/T3 Produto e Geração de Valor.md",
+    "03 Areas/Carreira/PDI/Trilhas/T2 Comunicação e Influência.md",
+    "03 Areas/Carreira/PDI/Trilhas/T1 System Design e Arquitetura.md",
+    "03 Areas/Carreira/PDI/Ciclos/2026.2.md",
+    "03 Areas/Carreira/PDI/Ciclos/2026.1.md",
+    "05 Fontes e Recursos/Redes Sociais",
+    "02 Projetos/meu-pdi/Sessions",
+    "03 Areas/Carreira/PDI/Trilhas",
+    "03 Areas/Carreira/PDI/Reunioes",
+    "03 Areas/Carreira/PDI/Projetos",
+    "03 Areas/Carreira/PDI/Metas",
+    "03 Areas/Carreira/PDI/Feedbacks",
+    "03 Areas/Carreira/PDI/Ciclos",
+    "03 Areas/Carreira/PDI/Acoes",
+    "03 Areas/Carreira/PDI"
+  ]
+}

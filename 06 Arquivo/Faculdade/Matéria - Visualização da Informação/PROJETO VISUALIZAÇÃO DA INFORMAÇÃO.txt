@@ -1,0 +1,16 @@
+PROJETO VISUALIZAÇÃO DA INFORMAÇÃO
+
+
+A avaliação se dará por conceito Satisfatório ou Insatisfatório. Você poderá realizar até 2 envios. A organização da entrega deverá seguir o seguinte padrão:
+
+1 único arquivo com o código (.py ou .ipynb); 
+
+1 único arquivo PDF (modelo) com:
+
+    Link do dataset real que foi utilizado utilizado;
+    Link da sua apresentação técnica (mostrando os códigos) e conceitual do projeto (Sugiro a ferramenta https://www.loom.com/ ou o próprio YouTube, grave somente a tela e a voz, o tempo máximo de gravação é de 5 min.);
+    Três gráficos de unidades diferentes baseados no mesmo dataset evidenciado anteriormente, lembre-se de utilizar uma visualização adequada em relação à natureza dos dados.
+
+
+
+Atenção: Não enviar arquivo zipado (Ex.: .zip, .rar, ou .7zip) - A correção se dará pela ordem de entrega, isso pode levar até 10 dias.
